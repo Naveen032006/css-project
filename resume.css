@@ -1,0 +1,32 @@
+
+body{
+    font-family:arial,sans-serif;
+    width:1000px;
+    
+}.page{
+    background-color: white;
+    margin-left:20%;
+    margin-right:20%;
+
+}
+.header{
+    display:inline-block;
+    margin-left:40%;
+    margin-top:15%;
+    line-height: 1.2;
+}
+#no{
+    padding-bottom:0;
+    margin-bottom:0;
+    color:#8F9184;
+}
+#mo{
+    margin-top:0;
+}
+.right{
+    
+    margin-left:0;
+    height:100%;
+    width:40%;
+    background-color:black;
+}

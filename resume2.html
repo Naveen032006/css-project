@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resume Template</title>
+<!--<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">-->
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        color: #333;
+    }
+
+    .resume {
+        display: flex;
+        width: 900px;
+        margin: 20px auto;
+        background: white;
+        border: 1px solid #ccc;
+    }
+
+    /* LEFT COLUMN */
+    .left {
+        width: 30%;
+        background-color: #0d3b53;
+        color: white;
+        padding: 20px;
+    }
+
+    .profile-pic {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        object-fit: cover;
+        display: block;
+        margin: 0 auto 20px auto;
+        border: 5px solid white;
+    }
+
+    h2.section-title {
+        font-size: 14px;
+        letter-spacing: 2px;
+        margin-top: 20px;
+        margin-bottom: 5px;
+    }
+
+    hr {
+        border: none;
+        height: 1px;
+        background-color: white;
+        margin-bottom: 15px;
+    }
+
+    .contact-item {
+        display: flex;
+        align-items: center;
+        margin-bottom: 10px;
+        font-size: 14px;
+    }
+
+    .contact-item i {
+        margin-right: 10px;
+    }
+
+    ul {
+        list-style: none;
+        padding-left: 0;
+        font-size: 14px;
+    }
+
+    ul li {
+        margin-bottom: 5px;
+    }
+
+    /* RIGHT COLUMN */
+    .right {
+        width: 70%;
+        padding: 30px;
+    }
+
+    .name {
+        font-size: 28px;
+        font-weight: bold;
+    }
+
+    .title {
+        font-size: 16px;
+        color: #666;
+        margin-bottom: 10px;
+    }
+
+    .blue-line {
+        width: 40px;
+        height: 3px;
+        background-color: #0d3b53;
+        margin-bottom: 20px;
+    }
+
+    .section {
+        margin-bottom: 20px;
+    }
+
+    .section h3 {
+        font-size: 16px;
+        color: #0d3b53;
+        margin-bottom: 10px;
+        border-bottom: 2px solid #eee;
+        padding-bottom: 3px;
+    }
+
+    .job {
+        margin-bottom: 15px;
+    }
+
+    .job-title {
+        font-weight: bold;
+    }
+
+    .job-date {
+        float: right;
+        color: #666;
+    }
+</style>
+</head>
+<body>
+
+<div class="resume">
+    <!-- LEFT COLUMN -->
+    <div class="left">
+        <img src="navven.jpg" alt="Profile Picture" class="profile-pic">
+        
+        <h2 class="section-title">CONTACT</h2>
+        <hr>
+        <div class="contact-item"><i class="fas fa-phone"></i> +91 9361667065</div>
+        <div class="contact-item"><i class="fas fa-envelope"></i> naveenkumar03202006.com</div>
+        <div class="contact-item"><i class="fas fa-map-marker-alt"></i> 123 Anywhere St., Any City</div>
+        <div class="contact-item"><i class="fas fa-globe"></i> www.reallygreatsite.com</div>
+
+        <h2 class="section-title">EDUCATION</h2>
+        <hr>
+        <p>2023 - 2027<br><b>Anna University</b><br>Master of Business Management</p>
+        <br>
+        <p>2025 - 2029<br><b>Wardiere University</b><br>Bachelor of Technology<br>CGPA: 8 / 10</p>
+
+        <h2 class="section-title">SKILLS</h2>
+        <hr>
+        <ul>
+            <li>Project Management</li>
+            <li>Public Relations</li>
+            <li>Teamwork</li>
+            <li>Time Management</li>
+            <li>Leadership</li>
+            <li>Effective Communication</li>
+            <li>Critical Thinking</li>
+        </ul>
+
+        <h2 class="section-title">LANGUAGES</h2>
+        <hr>
+        <ul>
+            <li>English (Fluent)</li>
+            <li>French (Fluent)</li>
+            <li>German (Basics)</li>
+            <li>Spanish (Intermediate)</li>
+        </ul>
+    </div>
+
+    <!-- RIGHT COLUMN -->
+    <div class="right">
+        <div class="name">RICHARD SANCHEZ</div>
+        <div class="title">MARKETING MANAGER</div>
+        <div class="blue-line"></div>
+
+        <div class="section">
+            <h3>PROFILE</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+        </div>
+
+        <div class="section">
+            <h3>WORK EXPERIENCE</h3>
+
+            <div class="job">
+                <div class="job-title">Borcelle Studio - Marketing Manager & Specialist<span class="job-date">2030 - Present</span></div>
+                <ul>
+                    <li>Develop and execute marketing strategies.</li>
+                    <li>Lead and mentor a high-performing team.</li>
+                    <li>Monitor brand consistency across channels.</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <div class="job-title">Fauget Studio - Marketing Manager & Specialist<span class="job-date">2025 - 2029</span></div>
+                <ul>
+                    <li>Create and manage marketing budget.</li>
+                    <li>Oversee market research and competitor analysis.</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <div class="job-title">Studio Showde - Marketing Manager & Specialist<span class="job-date">2024 - 2025</span></div>
+                <ul>
+                    <li>Develop and maintain strong relationships with partners.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h3>REFERENCE</h3>
+            <p><b>Estelle Darcy</b> - Wardiere Inc. / CTO</p>
+            <p><b>Harper Richard</b> - Wardiere Inc. / CEO</p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
